@@ -10,6 +10,7 @@
 - Outlook / Microsoft 账号环境配置（已亲手走过：关闭代理、Edge 直连成功）；
 - ChatGPT 免费账号用 Outlook 邮箱注册、收不到验证邮件等基础排错；
 - TikTok 用邮箱注册的流程问题；
+- **OpenClaw（小龙虾）在 Windows 上的安装前预检与安装排错**：判断该走 Windows Hub、PowerShell CLI 还是 WSL2；排查 Node、PATH、WSL、代理等常见卡点（已在本机隔离目录验证 `OpenClaw 2026.12.14` CLI 可运行）；
 - Word / Excel / PPT 的简单排版、格式和表格小问题；
 - Node / npm / Git / Python 环境的小问题。
 
@@ -20,6 +21,12 @@
 ## 免费实测清单
 
 可以先看这份根据 2026-12-17 实际搭建记录整理的[《Windows 上配置 AI 工具：实测踩坑清单》](guide/ai-setup-notes.md)：Clash Verge 规则模式、Outlook/Microsoft 账户、ChatGPT 免费账号、TikTok 邮箱注册，以及这次没成功的 Google 手机号验证经验。
+
+如果你是因为 **OpenClaw 在 Windows 上不知道怎么装** 找到这里，可以先运行这个免费的只读预检脚本：
+
+👉 <https://zwz-9.github.io/openclaw-ready/>（源码：<https://github.com/ZWZ-9/openclaw-ready>）
+
+它会在本机检查 Windows 版本、Node、WSL/虚拟化、磁盘和网络，并给出安装路线建议；不安装、不修改系统、不上传报告。
 
 ## 怎么下单
 
